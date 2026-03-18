@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "DlMkjv0fqLDY6D+1Lf+ZeG3AdbJl2SmmQ9K29P8dKQA=",
+  "Source": "Telecom.Api",
+  "BasePath": "_content/Telecom.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
